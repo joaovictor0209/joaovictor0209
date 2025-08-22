@@ -1,7 +1,6 @@
 <img align="right" height="250px" width="350" alt="Coding Animation" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" />
 
 # Olá, eu sou o João Victor
-
 **Backend Developer** e estudante apaixonado por tecnologia e desenvolvimento.
 
 ---
